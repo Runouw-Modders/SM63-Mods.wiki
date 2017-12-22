@@ -1,0 +1,1 @@
+Welcome to the SM63-Mods wiki! This wiki will (hopefully) fully detail what this project is, how to use it and how YOU can help. I'll get around to writing it eventually, but for now, you may as well come back later.
